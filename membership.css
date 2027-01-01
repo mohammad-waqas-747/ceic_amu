@@ -1,0 +1,286 @@
+
+/* =====================================
+   MEMBERSHIP PAGE - GENERAL
+===================================== */
+
+body {
+    background-color: white;
+}
+
+.membership-page {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 25px 0 0;
+    padding: 12px 20px 35px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* =====================================
+   MAIN MEMBERSHIP HEADING
+===================================== */
+
+.membership-heading {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 14px;
+    margin-bottom: 18px;
+}
+
+.membership-heading h1 {
+    color: #0b2e13;
+    font-family: 'Cinzel Decorative', Georgia, serif;
+    font-size: 28px;
+    font-weight: 900;
+    margin: 0;
+}
+
+
+/* =====================================
+   COMMON SECTION HEADING
+===================================== */
+
+.membership-section {
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.membership-section-title {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #0b2e13;
+    color: white;
+    text-align: center;
+    padding: 14px;
+}
+
+.membership-section-title h2 {
+    color: white;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+
+/* =====================================
+   MEMBERSHIP CONTENT
+===================================== */
+
+.membership-content {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 25px 30px;
+}
+
+.membership-intro {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 0 15px;
+}
+
+.membership-intro p {
+    color: #222;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 0;
+}
+
+
+/* =====================================
+   MEMBERSHIP BENEFITS
+===================================== */
+
+.benefits-container {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 25px 30px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 40px;
+    row-gap: 28px;
+}
+
+.benefit-card {
+    box-sizing: border-box;
+    background-color: white;
+    padding: 5px 0;
+}
+
+.benefit-card h3 {
+    color: #0b2e13;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 12px;
+}
+
+.benefit-card p {
+    color: #222;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: justify;
+    margin: 0;
+}
+
+
+/* =====================================
+   REGISTRATION SECTION
+===================================== */
+
+.registration-section {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #0b2e13;
+    padding: 35px 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.registration-content {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+}
+
+.registration-content h2 {
+    color: white;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 0 0 15px;
+}
+
+.registration-content p {
+    color: white;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0 0 22px;
+}
+
+
+/* =====================================
+   REGISTRATION BUTTON
+===================================== */
+
+.membership-btn {
+    display: inline-block;
+    box-sizing: border-box;
+    min-width: 230px;
+    padding: 13px 22px;
+    background-color: white;
+    color: #0b2e13;
+    border: none;
+    text-decoration: none;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: default;
+}
+
+.coming-soon {
+    display: block;
+    color: white;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin-top: 12px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .membership-page {
+        margin-top: 15px;
+        padding: 10px 8px 25px;
+    }
+
+    .membership-heading {
+        padding: 11px;
+        margin-bottom: 12px;
+    }
+
+    .membership-heading h1 {
+        font-size: 21px;
+    }
+
+    .membership-section-title {
+        padding: 12px 8px;
+    }
+
+    .membership-section-title h2 {
+        font-size: 18px;
+    }
+
+    .membership-content {
+        padding: 15px 10px;
+    }
+
+    .membership-intro {
+        padding: 8px 0 15px;
+    }
+
+    .membership-intro p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    /* BENEFITS */
+
+    .benefits-container {
+        grid-template-columns: 1fr;
+        padding: 18px 10px;
+        row-gap: 22px;
+    }
+
+    .benefit-card {
+        padding: 5px 0;
+    }
+
+    .benefit-card h3 {
+        font-size: 17px;
+        margin-bottom: 9px;
+    }
+
+    .benefit-card p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    /* REGISTRATION */
+
+    .registration-section {
+        margin-top: 22px;
+        padding: 27px 14px;
+    }
+
+    .registration-content h2 {
+        font-size: 20px;
+    }
+
+    .registration-content p {
+        font-size: 13px;
+    }
+
+    .membership-btn {
+        min-width: 200px;
+        padding: 12px 15px;
+        font-size: 11px;
+    }
+
+    .coming-soon {
+        font-size: 10px;
+    }
+
+}

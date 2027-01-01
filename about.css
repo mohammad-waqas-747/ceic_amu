@@ -1,0 +1,80 @@
+.heading{
+    text-align: center;
+    margin: 20px;
+    text-decoration: underline;
+}
+
+.sub-heading{
+    text-align: left;
+    margin: 20px;
+    text-decoration: underline;
+}
+
+.quote{
+    text-align: center;
+    margin: 20px;
+    text-decoration: underline;
+}
+
+.first-para{
+    margin: 20px;
+    margin-top: 30px;
+}
+
+.para{
+    margin: 20px;
+}
+
+.founders{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    max-width: 1000px;
+    padding: 15px;
+    gap: 100px;
+    border-bottom: 2px solid gray;
+}
+
+.photo{
+    width: 260px;
+    height: 278px;
+    object-fit: cover;
+}
+
+figcaption{
+    text-align: center;
+    /* text-decoration: underline; */
+}
+
+h3{
+    text-align: left;
+    margin: 20px;
+}
+
+/* Tablet responsiveness */
+@media (max-width: 768px) {
+    .founders {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .photo {
+        width: 220px;
+        height: 235px;
+    }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 540px) {
+    .founders {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .photo {
+        width: 240px;
+        height: 256px;
+        max-width: 100%;
+    }
+}

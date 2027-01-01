@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f4f7f6;
+}
+
+/* Header & Top Banner */
+
+.titles h1 {
+  font-family: 'Cinzel Decorative', Georgia, serif;
+}
+
+.site-header {
+  width: 100%;
+  height: 18vh;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #b8dcd4 0%, #e4f1ee 50%, #b8dcd4 100%);
+  padding: 16px 24px 20px;
+  border-bottom: 2px solid #163a37;
+  /* position: sticky;
+  top: 0; */
+}
+
+.banner {
+  max-width: 1200px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  width: 118px;
+  height: 118px;
+  object-fit: contain;
+}
+
+.titles {
+  text-align: center;
+  color: #122120;
+}
+
+.uni-name {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(1.4rem, 3.2vw, 2.5rem);
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  line-height: 1.2;
+}
+
+.club-name {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(0.95rem, 1.8vw, 1.35rem);
+  font-weight: 700;
+  font-style: italic;
+  margin-top: 6px;
+  letter-spacing: 0.5px;
+}
+
+/* Navigation Buttons */
+.navbar {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 14px;
+}
+
+.nav-btn {
+  background-color: #163a37;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  padding: 10px 26px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.nav-btn:hover {
+  background-color: #21544f;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+
+  /* Header: prevent logos and title from overlapping */
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    text-align: center;
+  }
+
+  header img {
+    width: 60px;
+    height: auto;
+  }
+
+  header h1 {
+    font-size: 1.35rem;
+    margin: 4px 0;
+  }
+
+  /* Navbar: allow links to wrap cleanly instead of colliding */
+  nav,
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+    padding: 8px 12px;
+  }
+
+  nav a {
+    font-size: 0.9rem;
+    padding: 4px 6px;
+    white-space: nowrap;
+    /* Keeps multi-word links like "POST HOLDERS" on one line */
+  }
+}
+
+@media (max-width: 480px) {
+
+  header {
+    padding: 10px 8px;
+    gap: 6px;
+  }
+
+  header img {
+    width: 48px;
+  }
+
+  header h1 {
+    font-size: 1.1rem;
+  }
+
+  nav,
+  nav ul {
+    gap: 6px 10px;
+    padding: 6px 8px;
+  }
+
+  nav a {
+    font-size: 0.8rem;
+    padding: 3px 5px;
+  }
+}

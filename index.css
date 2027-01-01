@@ -1,0 +1,93 @@
+
+
+
+.heading{
+    text-align: center;
+    margin: 20px;
+    text-decoration: underline;
+}
+
+.para{
+    margin: 20px;
+}
+
+.container{
+  margin: 20px;
+}
+
+.seniors{
+  display: block;
+  margin: 20px auto;
+  width: 500px;
+  height: 278px;
+  object-fit: cover;
+}
+
+#President{
+  object-position: center -50px;
+}
+
+#VP{
+  object-fit: cover;
+}
+
+.description{
+  text-align: center;
+  text-decoration: underline ;
+}
+
+/* Tablet & Mobile Responsiveness */
+@media (max-width: 768px) {
+  .container,
+  .para,
+  .heading {
+    margin: 15px;
+  }
+
+  .heading {
+    font-size: 1.5rem;
+  }
+
+  .para {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  .seniors {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  #President {
+    object-position: center 15%;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .container,
+  .para,
+  .heading {
+    margin: 12px;
+  }
+
+  .heading {
+    font-size: 1.3rem;
+  }
+
+  .description {
+    font-size: 0.95rem;
+  }
+
+  .seniors {
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+  }
+
+  #President {
+    object-position: center 10%;
+  }
+}
+
