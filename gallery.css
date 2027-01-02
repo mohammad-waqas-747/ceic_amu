@@ -115,7 +115,7 @@ body {
 #wide,
 #wide-photo {
     object-fit: cover;
-    object-position: 10px;
+    grid-column: span 3;
 }
 
 /* Responsive Adjustments for Mobile */
